@@ -90,10 +90,6 @@ npm start
 * JWT-based authentication
 * Role-based access for sessions
 
-## 📸 Screenshots
-
-
-
 ---
 
 ## 🛠️ Future Enhancements
